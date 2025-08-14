@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(169, 199, 189);
+}
+
+#cont {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#pageTitle {
+    font-size: 42px;
+}
+
+#btnNextPicture {
+    height: 50px;
+    width: 100px;
+    background-color: rgb(226, 192, 198);
+    border:  1px solid rgb(204, 165, 172);
+    color: rgb(34, 36, 36);
+    cursor: pointer;
+}
+
+#btnNextPicture:hover {
+    transition-duration: 0.7s;
+    background-color: rgb(189, 156, 163);
+    border:  1px solid rgb(189, 156, 163);
+    color: rgb(53, 54, 54);
+}
+
+#picture {
+    height: 500px;
+}
+
+#footerText {
+    text-align: center;
+    color: rgb(34, 36, 36);
+}
